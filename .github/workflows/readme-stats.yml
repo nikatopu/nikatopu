@@ -1,0 +1,41 @@
+name: Update README stats cards
+
+on:
+  schedule:
+    - cron: "17 3 * * *" # daily
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate stats card
+        uses: readme-tools/github-readme-stats-action@v1
+        with:
+          card: stats
+          options: username=nikatopu&show_icons=true&bg_color=0b1221&title_color=22d3ee&icon_color=2dd4bf&text_color=94a3b8&border_color=1e3a5f&border_radius=12&include_all_commits=true&count_private=true
+          path: assets/stats/stats.svg
+          # STATS_TOKEN = a personal access token (read:user, repo) so private
+          # contributions are counted; falls back to the default token otherwise.
+          token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
+
+      - name: Generate top languages card
+        uses: readme-tools/github-readme-stats-action@v1
+        with:
+          card: top-langs
+          options: username=nikatopu&layout=compact&bg_color=0b1221&title_color=22d3ee&text_color=94a3b8&border_color=1e3a5f&border_radius=12&langs_count=8
+          path: assets/stats/top-langs.svg
+          token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
+
+      - name: Commit cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/stats
+          git diff --staged --quiet || git commit -m "chore: update README stats cards"
+          git push
