@@ -61,7 +61,7 @@
   <g class="in" style="animation-delay:.3s">
     <text x="504" y="48" class="eyebrow">// TOP LANGUAGES</text>
     <text x="868" y="48" class="note" text-anchor="end">by code size</text>
-    <rect x="504" y="76" width="186.2" height="8" rx="4" fill="#0891b2"/><rect x="692.2" y="76" width="52.6" height="8" rx="4" fill="#d97706"/><rect x="746.8" y="76" width="37.2" height="8" rx="4" fill="#8b5cf6"/><rect x="785.9" y="76" width="32.4" height="8" rx="4" fill="#0d9488"/><rect x="820.3" y="76" width="13" height="8" rx="4" fill="#f43f5e"/><rect x="835.4" y="76" width="32.6" height="8" rx="4" fill="#475569"/>
+    <rect x="504" y="76" width="186.2" height="8" rx="4" fill="#0891b2"/><rect x="692.2" y="76" width="52.6" height="8" rx="4" fill="#d97706"/><rect x="746.8" y="76" width="37.1" height="8" rx="4" fill="#8b5cf6"/><rect x="786" y="76" width="32.4" height="8" rx="4" fill="#0d9488"/><rect x="820.3" y="76" width="13" height="8" rx="4" fill="#f43f5e"/><rect x="835.4" y="76" width="32.6" height="8" rx="4" fill="#475569"/>
     <circle cx="509" cy="115.5" r="5" fill="#0891b2"/><text x="522" y="120" class="name">TypeScript</text><text x="664" y="120" class="note" text-anchor="end">53%</text>
     <circle cx="691" cy="115.5" r="5" fill="#d97706"/><text x="704" y="120" class="name">SCSS</text><text x="846" y="120" class="note" text-anchor="end">15%</text>
     <circle cx="509" cy="145.5" r="5" fill="#8b5cf6"/><text x="522" y="150" class="name">JavaScript</text><text x="664" y="150" class="note" text-anchor="end">10%</text>
