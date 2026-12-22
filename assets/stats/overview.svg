@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 230" width="900" height="230" role="img" aria-labelledby="t d">
   <title id="t">nikatopu: GitHub stats and top languages</title>
-  <desc id="d">3,567 contributions since 2022. In the last 12 months: 246 active days, 1,503 contributions in private repositories, 281 public commits. 25 public repositories with 5 stars. Top languages: TypeScript 49%, SCSS 15%, JavaScript 10%, Java 8.9%, Python 4.5%, Other 12%.</desc>
+  <desc id="d">3,646 contributions since 2022. In the last 12 months: 247 active days, 1,582 contributions in private repositories, 281 public commits. 25 public repositories with 5 stars. Top languages: TypeScript 49%, SCSS 15%, JavaScript 10%, Java 8.9%, Python 4.5%, Other 12%.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#0b1221"/>
@@ -29,17 +29,17 @@
   <text x="32" y="48" class="eyebrow in" style="animation-delay:.05s">// AT A GLANCE</text>
   <g class="in" style="animation-delay:0.1s">
     <text x="32" y="78" class="label">Contributions</text>
-    <text x="32" y="108" class="value">3,567</text>
+    <text x="32" y="108" class="value">3,646</text>
     <text x="32" y="128" class="note">since 2022</text>
   </g>
   <g class="in" style="animation-delay:0.16s">
     <text x="178" y="78" class="label">Active days</text>
-    <text x="178" y="108" class="value">246</text>
+    <text x="178" y="108" class="value">247</text>
     <text x="178" y="128" class="note">last 12 months</text>
   </g>
   <g class="in" style="animation-delay:0.22s">
     <text x="324" y="78" class="label">In private repos</text>
-    <text x="324" y="108" class="value">1,503</text>
+    <text x="324" y="108" class="value">1,582</text>
     <text x="324" y="128" class="note">last 12 months</text>
   </g>
   <g class="in" style="animation-delay:0.28s">
