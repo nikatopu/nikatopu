@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 230" width="900" height="230" role="img" aria-labelledby="t d">
   <title id="t">nikatopu: GitHub stats and top languages</title>
-  <desc id="d">3,646 contributions since 2022. In the last 12 months: 247 active days, 1,582 contributions in private repositories, 281 public commits. 25 public repositories with 5 stars. Top languages: TypeScript 49%, SCSS 15%, JavaScript 10%, Java 8.9%, Python 4.5%, Other 12%.</desc>
+  <desc id="d">3,660 contributions since 2022. In the last 12 months: 249 active days, 1,582 contributions in private repositories, 295 public commits. 25 public repositories with 5 stars. Top languages: TypeScript 49%, SCSS 15%, JavaScript 10%, Java 8.6%, Python 4.7%, Other 12%.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#0b1221"/>
@@ -29,12 +29,12 @@
   <text x="32" y="48" class="eyebrow in" style="animation-delay:.05s">// AT A GLANCE</text>
   <g class="in" style="animation-delay:0.1s">
     <text x="32" y="78" class="label">Contributions</text>
-    <text x="32" y="108" class="value">3,646</text>
+    <text x="32" y="108" class="value">3,660</text>
     <text x="32" y="128" class="note">since 2022</text>
   </g>
   <g class="in" style="animation-delay:0.16s">
     <text x="178" y="78" class="label">Active days</text>
-    <text x="178" y="108" class="value">247</text>
+    <text x="178" y="108" class="value">249</text>
     <text x="178" y="128" class="note">last 12 months</text>
   </g>
   <g class="in" style="animation-delay:0.22s">
@@ -44,7 +44,7 @@
   </g>
   <g class="in" style="animation-delay:0.28s">
     <text x="32" y="152" class="label">Public commits</text>
-    <text x="32" y="182" class="value">281</text>
+    <text x="32" y="182" class="value">295</text>
     <text x="32" y="202" class="note">last 12 months</text>
   </g>
   <g class="in" style="animation-delay:0.33999999999999997s">
@@ -61,12 +61,12 @@
   <g class="in" style="animation-delay:.3s">
     <text x="504" y="48" class="eyebrow">// TOP LANGUAGES</text>
     <text x="868" y="48" class="note" text-anchor="end">by code size</text>
-    <rect x="504" y="76" width="174.2" height="8" rx="4" fill="#0891b2"/><rect x="680.2" y="76" width="52.6" height="8" rx="4" fill="#d97706"/><rect x="734.8" y="76" width="36.9" height="8" rx="4" fill="#8b5cf6"/><rect x="773.7" y="76" width="31.4" height="8" rx="4" fill="#0d9488"/><rect x="807.1" y="76" width="16" height="8" rx="4" fill="#f43f5e"/><rect x="825" y="76" width="43" height="8" rx="4" fill="#475569"/>
+    <rect x="504" y="76" width="175.2" height="8" rx="4" fill="#0891b2"/><rect x="681.2" y="76" width="53.1" height="8" rx="4" fill="#d97706"/><rect x="736.3" y="76" width="35.9" height="8" rx="4" fill="#8b5cf6"/><rect x="774.2" y="76" width="30.5" height="8" rx="4" fill="#0d9488"/><rect x="806.8" y="76" width="16.7" height="8" rx="4" fill="#f43f5e"/><rect x="825.5" y="76" width="42.5" height="8" rx="4" fill="#475569"/>
     <circle cx="509" cy="115.5" r="5" fill="#0891b2"/><text x="522" y="120" class="name">TypeScript</text><text x="664" y="120" class="note" text-anchor="end">49%</text>
     <circle cx="691" cy="115.5" r="5" fill="#d97706"/><text x="704" y="120" class="name">SCSS</text><text x="846" y="120" class="note" text-anchor="end">15%</text>
     <circle cx="509" cy="145.5" r="5" fill="#8b5cf6"/><text x="522" y="150" class="name">JavaScript</text><text x="664" y="150" class="note" text-anchor="end">10%</text>
-    <circle cx="691" cy="145.5" r="5" fill="#0d9488"/><text x="704" y="150" class="name">Java</text><text x="846" y="150" class="note" text-anchor="end">8.9%</text>
-    <circle cx="509" cy="175.5" r="5" fill="#f43f5e"/><text x="522" y="180" class="name">Python</text><text x="664" y="180" class="note" text-anchor="end">4.5%</text>
+    <circle cx="691" cy="145.5" r="5" fill="#0d9488"/><text x="704" y="150" class="name">Java</text><text x="846" y="150" class="note" text-anchor="end">8.6%</text>
+    <circle cx="509" cy="175.5" r="5" fill="#f43f5e"/><text x="522" y="180" class="name">Python</text><text x="664" y="180" class="note" text-anchor="end">4.7%</text>
     <circle cx="691" cy="175.5" r="5" fill="#475569"/><text x="704" y="180" class="name">Other</text><text x="846" y="180" class="note" text-anchor="end">12%</text>
   </g>
 </svg>
